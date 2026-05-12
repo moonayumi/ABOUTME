@@ -76,6 +76,4 @@ Currently interested in reproducible research workflows, biological data interpr
 
 
 ## Contact
-e-mail: kauamdcarvalho@gmail.com
-* LinkedIn:
-* Email:
+* Email: kauamdcarvalho@gmail.com
