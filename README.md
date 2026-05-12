@@ -19,7 +19,7 @@ Currently interested in reproducible research workflows, biological data interpr
 ## Research & Community
 
 * Member of the Reproducible Bioinformatics Code Club
-* Participant in online Bioinformatics Meetings
+* Participant of the Bioinformatics Meetings Online Club
 * Exploring computational approaches for biological data analysis
 * Interested in open science and reproducible research
 
